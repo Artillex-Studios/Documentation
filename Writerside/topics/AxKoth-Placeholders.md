@@ -7,8 +7,8 @@
 | %axkoth_&lt;KOTH>_active% | %\active% |
 
 ## List of placeholders:
-|-|-|
-| Placeholder | Description |
+| Placeholder   | Description  |
+|------------------------------------------------------|------------------------------|
 | %axkoth_&lt;KOTH>_active%  | true or false, is the koth running? |
 | %axkoth_&lt;KOTH>_name% | the raw name of the koth |
 | %axkoth_&lt;KOTH>_displayName% | the colored display name of the koth |
