@@ -1,4 +1,4 @@
-# AxShovels (❗NEW)
+# AxShovels
 
 ### What is AxShovels?
 - An all-in-one custom shovel plugin focused on performance & customizability.
