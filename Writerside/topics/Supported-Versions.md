@@ -27,7 +27,7 @@ There is also no guaranteed support for modded platforms.
 | 🪶 AxChatGames        | ❌       | ❌                | ❌                | ✅          |
 | 🪶 AxDarkAuctions     | ❌       | ❌                | 🔨 (last: 1.2.2)  | ✅          |
 | 🪶🦑➰ AxDiscordLink     | ❌       | ❌                | ❌  | ✅          |
-| 🪶 AxDungeons     | ❌       | ❌                | ❌  | ✅          |
+| AxDungeons     | ❌       | ❌                | ❌  | ✅          |
 | 🪶 AxEnvoys           | ❌       | 🔨 (last: 2.6.0)  | 🔨 (last: 2.6.0)  | ✅ (except 26.4.1)          |
 | 🪶 AxGens             | ❌       | 🔨 (last: 2.25.1) | 🔨 (last: 2.27.3) | ✅          |
 | 🪶 AxGlow             | ❌       | ❌                | ❌                | ✅          |
