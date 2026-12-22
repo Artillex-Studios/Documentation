@@ -364,5 +364,15 @@
             <toc-element topic="AxCosmetics-Supported-Plugins.md"/>
             <toc-element topic="AxCosmetics-Developer-API.md"/>
         </toc-element>
+        <toc-element topic="AxDungeons.md">
+            <toc-element topic="AxDungeons-Commands.md"/>
+            <toc-element topic="AxDungeons-Configuration.md"/>
+            <toc-element topic="AxDungeons-Placeholders.md">
+            </toc-element>
+            <toc-element topic="AxDungeons-Supported-Plugins.md"/>
+            <toc-element topic="AxDungeons-World-Systems.md">
+            </toc-element>
+            <toc-element topic="AxDungeons-Common-Issues.md"/>
+        </toc-element>
     </toc-element>
 </instance-profile>

@@ -11,6 +11,7 @@
 
 | Plugin        | Backpack | Bank | Container | Currency | Custom Block | Level | Protection | Shop | Stacker | Team | Vanish |
 |---------------|----------|------|-----------|----------|--------------|-------|------------|------|---------|------|--------|
+| AxDungeons        | ❌       | ❌   | ❌        | ❌       | ❌           | ❌    | ❌         | ❌   | ❌      | ✅   | ❌     |
 | AxKoth        | ❌       | ❌   | ❌        | ❌       | ❌           | ❌    | ❌         | ❌   | ❌      | ✅   | ❌     |
 | AxPlayerWarps | ❌       | ❌   | ❌        | ✅       | ❌           | ❌    | ✅         | ❌   | ❌      | ❌   | ❌     |
 | AxSellChests  | ❌       | ✅   | ❌        | ✅       | ❌           | ❌    | ✅         | ✅   | ✅      | ❌   | ❌     |
