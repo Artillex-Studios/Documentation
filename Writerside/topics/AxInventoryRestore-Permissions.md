@@ -10,3 +10,5 @@
 * axinventoryrestore.reload - Permission to use /axir reload
 * axinventoryrestore.manualbackup - Permission to use /axir save &lt;player\> or /axir save *
 * axinventoryrestore.cleanup - Permission to use /axir cleanup
+* axinventoryrestore.discord-request - Ability to request a discord restore
+* axinventoryrestore.dontsave - The plugin will not create backups for players with this permission
