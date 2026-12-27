@@ -37,7 +37,7 @@ There is also no guaranteed support for modded platforms.
 | 🪶 AxKills            | ✅ 1.8+  | ✅                | ✅                | ✅          |
 | 🪶 AxKoth             | ❌       | 🔨 (last: 2.10.1) | 🔨 (last: 2.13.0) | ✅          |
 | 🪶 AxLobby            | ❌       | ❌                | ❌                | ✅          |
-| AxMines            | ❌       | 🔨 (last: 1.3.0)  | 🔨 (last: 1.3.0)  | ✅ (except 26.4.1)          |
+| AxMines            | ❌       | 🔨 (last: 1.3.0)  | 🔨 (last: 1.3.0)  | ✅          |
 | 🪶 AxMinions          | ❌       | 🔨 (last: 1.0.13) | 🔨 (last: 1.0.13) | ✅ (except 26.4.1)          |
 | 🪶 AxPickaxes         | ❌       | ❌                | ❌                | ✅          |
 | 🪶 AxPlayerWarps      | ❌       | 🔨 (last: 1.2.1)  | 🔨 (last: 1.7.0)  | ✅          |
@@ -54,6 +54,7 @@ There is also no guaranteed support for modded platforms.
 | 🪶 AxTrade            | ❌       | 🔨 (last: 1.10.1) | 🔨 (last: 1.14.1) | ✅          |
 | 🪶 AxTreasures        | ❌       | ❌                | ❌                | ✅          |
 | 🪶 AxVaults           | ❌       | 🔨 (last: 2.4.1)  | 🔨 (last: 2.6.4)  | ✅          |
+| 🪶 AxVouchers           | ❌       | ❌  | ❌  | ✅          |
 
 ### Some notes:
 - Our core library ([AxAPI](https://github.com/Artillex-Studios/AxAPI)) uses NMS, which means that we have to push an update for (almost) every new minecraft update.
