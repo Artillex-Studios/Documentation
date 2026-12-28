@@ -1,5 +1,6 @@
-# AxVouchers
- 
+# AxVouchers (❗NEW)
+[DOWNLOAD](https://www.artillex-studios.com/products/40/axvouchers) 
+
 * A feature-filled voucher plugin!
 
 ### Features:

@@ -1,4 +1,4 @@
-# AxChat (❗NEW)
+# AxChat
 
 ### What is AxChat?
 

@@ -8,6 +8,8 @@
 - A multi instance dungeon plugin with an easy to use in-game editor.
 - Enter the editor, place down triggers and set functions, exit and play what you have created.
 
+<video src="https://youtu.be/pFR17K9I6m0"/>
+
 ![image_319.png](image_319.png)
 
 ![image_320.png](image_320.png)
