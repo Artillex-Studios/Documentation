@@ -76,6 +76,7 @@
 - KingdomsX (CryptoMorin)
 - Lands (Angeschossen)
 - PlotSquared (IntellectualSites)
+- Skyllia (Euphillya)
 - SuperiorSkyblock2 (Ome_R)
 - Towny (TownyAdvanced)
 - WorldGuard (EngineHub)
@@ -86,7 +87,10 @@
 - EconomyShopGUI (Gypopo) - ℹ️ both the free and the premium versions are supported
 - EssentialsX (md678685)
 - ExcellentShop (NightExpress)
+- PheonixShop (Splitrox)
 - ShopGUIPlus (brc-plugins)
+- Stonkz (mattbaconz)
+- zMClans (zMarkitos)
 - zShop (Maxlego08)
 
 ### Stacker {collapsible="true"}
@@ -106,6 +110,7 @@
 - Parties (AlessioDP)
 - SaberFactions (SaberLLC)
 - SimpleClans (RoinujNosde)
+- Skyllia (Euphillya)
 - SuperiorSkyBlock2 (Ome_R)
 - Towny (TownyAdvanced)
 - UltimateClans (TribeCraft Studio)
